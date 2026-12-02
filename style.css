@@ -112,6 +112,7 @@ p{margin:0 0 1em;max-width:68ch}
 .foot-row{display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px}
 .foot p{margin:0;font-size:15px}
 .foot .updated{flex-basis:100%;order:9;font-size:13px;color:#D8DAE3}
+.foot .where{flex-basis:100%;order:8;font-size:14px;color:#D8DAE3}
 .foot-links{list-style:none;margin:0 0 0 auto;padding:0;display:flex;flex-wrap:wrap;gap:20px}
 .foot-links a{color:var(--white);font-size:15px}
 
