@@ -95,6 +95,8 @@ p{margin:0 0 1em;max-width:68ch}
 .founding h2{color:var(--white)}
 .founding p{font-size:1.1rem}
 .founding .btn{margin-top:12px}
+.founding .or{margin-top:20px}
+.founding .or a{color:var(--white);text-decoration:underline}
 
 /* faq */
 .faq{padding-top:96px;padding-bottom:96px}
